@@ -16,26 +16,25 @@
 
 ### 📊 Executive Dashboard
 <!-- Add screenshot here -->
-> _Screenshot coming soon_
+<img width="1366" height="1348" alt="screencapture-localhost-8501-2026-05-21-18_52_37" src="https://github.com/user-attachments/assets/f78df561-e386-41c0-8358-55d6aa11ccec" />
 
 ---
 
 ### 📥 Accounts Payable
 <!-- Add screenshot here -->
-> _Screenshot coming soon_
+<img width="1366" height="764" alt="screencapture-localhost-8501-2026-05-21-18_53_25" src="https://github.com/user-attachments/assets/d1094cd3-fc02-4760-89c5-1c34f6c032a7" />
 
 ---
 
 ### 📤 Accounts Receivable
 <!-- Add screenshot here -->
-> _Screenshot coming soon_
+<img width="1366" height="1017" alt="screencapture-localhost-8501-2026-05-21-18_53_45" src="https://github.com/user-attachments/assets/55ed02c2-c4bc-48ce-a3f3-a6c072672245" />
 
 ---
 
 ### 📋 Budget vs Actual
 <!-- Add screenshot here -->
-> _Screenshot coming soon_
-
+<img width="1366" height="1128" alt="screencapture-localhost-8501-2026-05-21-19_07_54" src="https://github.com/user-attachments/assets/5b2c1f98-7715-42b6-a51a-d24f25e43bf4" />
 ---
 
 ## ✨ Features
